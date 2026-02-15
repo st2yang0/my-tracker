@@ -1,0 +1,25 @@
+{
+  "subscriptions": [
+    {
+      "id": "lilianweng",
+      "name": "Lilian Weng's Blog",
+      "type": "rss",
+      "url": "https://lilianweng.github.io/feed.xml",
+      "enabled": true
+    },
+    {
+      "id": "recsys-frontier",
+      "name": "RecSys Frontier Blog",
+      "type": "rss",
+      "url": "https://blog.recsys-frontier.com/feed.xml",
+      "enabled": true
+    },
+    {
+      "id": "arxiv-cs-ir",
+      "name": "arXiv CS.IR Recent",
+      "type": "rss",
+      "url": "https://export.arxiv.org/rss/cs.IR",
+      "enabled": true
+    }
+  ]
+}
